@@ -1,0 +1,28 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 500px;
+    background-color: rgb(149, 196, 151);
+}
+
+h1{
+    text-transform: uppercase;
+    color: rgb(2, 37, 2);
+}
+
+input{
+    padding: 5px;
+    margin: 10px
+}
+
+button {
+    padding: 5px;
+    margin: 10px;
+    border-radius: 5px;
+    border-color: rgb(39, 77, 42);
+    background-color: rgb(115, 148, 78);
+    color: white;
+}
